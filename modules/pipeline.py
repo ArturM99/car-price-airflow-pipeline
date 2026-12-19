@@ -19,6 +19,7 @@ from sklearn.svm import SVC
 # -> $PROJECT_PATH when running in Airflow
 # -> otherwise - current directory for local runs
 
+path = os.environ.get('PROJECT_PATH', '.')
 
 def filter_data(df: pd.DataFrame) -> pd.DataFrame:
     columns_to_drop = [
