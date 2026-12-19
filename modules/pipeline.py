@@ -20,6 +20,7 @@ from sklearn.svm import SVC
 # -> иначе - текущая директория при локальном запуске
 path = os.environ.get('PROJECT_PATH', '.')
 
+path = os.environ.get('PROJECT_PATH', '.')
 
 def filter_data(df: pd.DataFrame) -> pd.DataFrame:
     columns_to_drop = [
